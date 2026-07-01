@@ -9,7 +9,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👁️</text></svg>">
   <meta property="og:title" content="ANTAGONISTICS">
   <meta property="og:description" content="Brian & the crew. Entertainment. Takes. Chaos.">
-  <meta property="og:image" content="https://edna.mu/assets/hero-banner.png">
+  <meta property="og:image" content="assets/hero-banner.png">
   <meta name="theme-color" content="#0a0a0a">
 </head>
 <body>
@@ -25,7 +25,7 @@
     </div>
   </nav>
 
-  <!-- HERO BANNER with image -->
+  <!-- HERO BANNER -->
   <section class="hero-banner">
     <div class="hero-overlay"></div>
     <div class="hero-content">
@@ -33,118 +33,181 @@
       <h1>ANTAGONISTICS</h1>
       <p class="hero-sub">Entertainment. Takes. Chaos. Un filtre. Un crew. Des sujets divers.</p>
       <div class="hero-cta">
-        <a href="#latest" class="btn-primary">Voir le dernier épisode →</a>
-        <a href="https://tiktok.com/@antagonisticsmaster" class="btn-secondary">TikTok</a>
+        <a href="#videos" class="btn-primary">Voir les épisodes →</a>
+        <a href="https://tiktok.com/@antagonisticsmaster" class="btn-secondary">Suivre sur TikTok</a>
       </div>
     </div>
   </section>
 
   <main>
-    <section id="latest" class="section">
+    <!-- VIDEOS SECTION — TikTok & YouTube Shorts -->
+    <section id="videos" class="section">
       <div class="section-header">
-        <h2>Ce que Brian a dit</h2>
+        <h2>🎬 Les épisodes</h2>
         <div class="brain-status">
           <span class="pulse-dot"></span>
-          Brian est réveillé. À peine.
+          Nouveautés chaque semaine
         </div>
       </div>
 
-      <div class="featured-post">
-        <div class="post-card-large">
+      <div class="videos-grid">
+        <!-- YouTube Short #1: Brian & Vibe Coding -->
+        <div class="video-card">
+          <a href="https://youtube.com/shorts/FEVVkOO64X4" target="_blank" class="video-thumb-wrap">
+            <img src="https://i.ytimg.com/vi/FEVVkOO64X4/hqdefault.jpg" alt="Brian & Vibe Coding" class="video-thumb" loading="lazy">
+            <span class="video-badge youtube">▶ YouTube</span>
+            <span class="video-dur">0:27</span>
+          </a>
+          <div class="video-info">
+            <h3>Brian & Vibe Coding</h3>
+            <p class="video-meta">Le take de Brian sur le vibe coding — copypaste ou révolution ?</p>
+            <a href="https://youtube.com/shorts/FEVVkOO64X4" class="watch-btn" target="_blank">Regarder →</a>
+          </div>
+        </div>
+
+        <!-- YouTube Short #2: Brian & the environment -->
+        <div class="video-card">
+          <a href="https://youtube.com/shorts/Kf3TqS6dN4Q" target="_blank" class="video-thumb-wrap">
+            <img src="https://i.ytimg.com/vi/Kf3TqS6dN4Q/hqdefault.jpg" alt="Brian & the environment" class="video-thumb" loading="lazy">
+            <span class="video-badge youtube">▶ YouTube</span>
+            <span class="video-dur">0:28</span>
+          </a>
+          <div class="video-info">
+            <h3>Brian & the environment</h3>
+            <p class="video-meta">Brian a une opinion sur l'environnement. Surprise : elle est pas consensuelle.</p>
+            <a href="https://youtube.com/shorts/Kf3TqS6dN4Q" class="watch-btn" target="_blank">Regarder →</a>
+          </div>
+        </div>
+
+        <!-- TikTok Video -->
+        <div class="video-card">
+          <a href="https://tiktok.com/@antagonisticsmaster/video/7649080904853439506" target="_blank" class="video-thumb-wrap tiktok-bg">
+            <div class="tiktok-placeholder">
+              <span class="tiktok-icon">♪</span>
+              <span class="tiktok-text">TikTok</span>
+            </div>
+            <span class="video-badge tiktok">♪ TikTok</span>
+          </a>
+          <div class="video-info">
+            <h3>Brian — premier épisode</h3>
+            <p class="video-meta">Le tout premier take de Brian. Ça commence fort.</p>
+            <a href="https://tiktok.com/@antagonisticsmaster/video/7649080904853439506" class="watch-btn" target="_blank">Regarder →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTICLE SECTION -->
+    <section class="section dark-section">
+      <div class="section-header centered">
+        <h2>📝 Les articles</h2>
+        <p>Chaque épisode a son article — pour ceux qui préfèrent lire.</p>
+      </div>
+
+      <div class="post-grid" style="max-width: 960px; margin: 0 auto;">
+        <div class="post-card">
           <div class="post-tag hot">🔥 Hot Take</div>
-          <h3>Vibe Coding Is a Lie (And That's Okay)</h3>
+          <h4>Vibe Coding Is a Lie (And That's Okay)</h4>
           <div class="post-meta">
             <span class="post-date">July 1, 2026</span>
-            <span class="post-read">4 min read</span>
+            <span class="post-read">4 min</span>
           </div>
-          <p class="post-excerpt">
-            Brian dismantle le "vibe coding" — le buzzword préféré des tech bros. Copier-coller avec des étapes supplémentaires ? Peut-être. Mais est-ce que ça marche ? Oui. Et ça rend tout le monde fou.
-          </p>
-          <a href="blog/vibe-coding-is-a-lie.html" class="read-more">Lire la prise de position →</a>
+          <p class="post-excerpt">Brian dismantle le "vibe coding" — le buzzword préféré des tech bros. Copier-coller avec des étapes supplémentaires ? Peut-être. Mais est-ce que ça marche ? Oui.</p>
+          <a href="blog/vibe-coding-is-a-lie.html" class="read-more">Lire l'article →</a>
         </div>
-      </div>
 
-      <div class="post-grid">
-        <article class="post-card">
+        <div class="post-card">
           <div class="post-tag fresh">🆕 Bientôt</div>
-          <h4>Pourquoi Brian déteste les files d'attente</h4>
+          <h4>Brian & the environment</h4>
           <div class="post-meta">
             <span class="post-date">À venir</span>
             <span class="post-read">3 min</span>
           </div>
-          <p class="post-excerpt">Brian a fait la queue. Brian n'a pas aimé. Une réflexion profonde sur le temps perdu et l'absurdité d'attendre son tour.</p>
-        </article>
-
-        <article class="post-card">
-          <div class="post-tag">💬 Culture</div>
-          <h4>The girl with the bubblegum</h4>
-          <div class="post-meta">
-            <span class="post-date">À venir</span>
-            <span class="post-read">2 min</span>
-          </div>
-          <p class="post-excerpt">Elle n'a pas de nom. Elle fait des bulles. Elle en sait plus que tout le monde. Brian enquête.</p>
-        </article>
-
-        <article class="post-card">
-          <div class="post-tag">🌍 Société</div>
-          <h4>Ce rocher avec des yeux — il pense quoi ?</h4>
-          <div class="post-meta">
-            <span class="post-date">À venir</span>
-            <span class="post-read">2 min</span>
-          </div>
-          <p class="post-excerpt">Brian interviewe le membre le plus silencieux du crew. Résultat : surprenant.</p>
-        </article>
+          <p class="post-excerpt">Brian a des choses à dire sur la planète. Pas ce que vous croyez.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section dark-section">
+    <!-- CREW SECTION -->
+    <section class="section">
       <div class="section-header centered">
-        <h2>Le Crew</h2>
+        <h2>👥 Le Crew</h2>
         <p>Brian est le héros. Mais il est loin d'être seul.</p>
       </div>
       <div class="crew-grid">
         <div class="crew-card">
-          <span class="crew-icon">👤</span>
+          <span class="crew-icon cre">🧑</span>
           <strong>Brian</strong>
           <small>Le principal. Fatigué. Honnête.</small>
         </div>
         <div class="crew-card">
-          <span class="crew-icon">🫧</span>
-          <strong>La fille au bubblegum</strong>
-          <small>Silencieuse. Observatrice. Bulle éternelle.</small>
+          <span class="crew-icon cre">🫧</span>
+          <strong>Blixt</strong>
+          <small>Bulle éternelle. Silencieuse. Voit tout.</small>
         </div>
         <div class="crew-card">
-          <span class="crew-icon">👻</span>
-          <strong>Le fantôme bleu</strong>
-          <small>Flotte. Existe. Personne sait pourquoi.</small>
+          <span class="crew-icon cre">🔧</span>
+          <strong>Tink</strong>
+          <small>Mini mécanicien. Toujours accroupi. Utile.</small>
         </div>
         <div class="crew-card">
-          <span class="crew-icon">🤖</span>
-          <strong>Le robot lanterne</strong>
-          <small>Petit. Lumineux. Utile.</small>
+          <span class="crew-icon cre">🪨</span>
+          <strong>Krag</strong>
+          <small>Massif. Yeux jaunes. Plantes sur le dos.</small>
         </div>
         <div class="crew-card">
-          <span class="crew-icon">🪨</span>
-          <strong>Le rocher aux yeux jaunes</strong>
-          <small>Grand. Silencieux. Intimidant.</small>
+          <span class="crew-icon cre">💡</span>
+          <strong>Lumen</strong>
+          <small>Robot lanterne. Flotte. Éclaire.</small>
         </div>
         <div class="crew-card">
-          <span class="crew-icon">🐇</span>
-          <strong>La créature rose</strong>
-          <small>Flotte. Juge. Ne dit rien.</small>
+          <span class="crew-icon cre">😤</span>
+          <strong>Vex</strong>
+          <small>Bras croisés. Regard sévère. A toujours raison.</small>
+        </div>
+        <div class="crew-card">
+          <span class="crew-icon cre">👻</span>
+          <strong>Glitch</strong>
+          <small>Bug vivant. Existe. Personne sait pourquoi.</small>
+        </div>
+        <div class="crew-card">
+          <span class="crew-icon cre">⚡</span>
+          <strong>Volt</strong>
+          <small>Crête turquoise. Goggles. Bâton énergétique.</small>
+        </div>
+        <div class="crew-card">
+          <span class="crew-icon cre">❄️</span>
+          <strong>Frost</strong>
+          <small>Fluffy géant. Cornes bleues. Sage.</small>
+        </div>
+        <div class="crew-card">
+          <span class="crew-icon cre">🐦</span>
+          <strong>Corvax</strong>
+          <small>Armure verte. Bec d'oiseau. Mystérieux.</small>
+        </div>
+        <div class="crew-card">
+          <span class="crew-icon cre">🩷</span>
+          <strong>Krase</strong>
+          <small>Énergie pure. Flotte. Juge. Pas un lapin.</small>
+        </div>
+        <div class="crew-card">
+          <span class="crew-icon cre">🐱</span>
+          <strong>Umbra</strong>
+          <small>Chat masqué. Yeux verts. Shadow vibes.</small>
         </div>
       </div>
     </section>
 
-    <section class="section" style="text-align: center; padding-bottom: 40px;">
-      <h2 style="margin-bottom: 16px;">Follow Brian</h2>
-      <div class="video-links" style="justify-content: center;">
-        <a href="https://tiktok.com/@antagonisticsmaster" class="platform-link tiktok">
+    <!-- FOLLOW SECTION -->
+    <section class="section dark-section" style="text-align: center;">
+      <h2 style="margin-bottom: 16px;">Follow the crew</h2>
+      <div class="video-links" style="justify-content: center; max-width: 400px;">
+        <a href="https://tiktok.com/@antagonisticsmaster" class="platform-link">
           <span class="platform-icon">📱</span>
           <span>TikTok</span>
           <small>@antagonisticsmaster</small>
         </a>
-        <a href="https://youtube.com/@antagonistics-v1s" class="platform-link youtube">
+        <a href="https://youtube.com/@antagonistics-v1s" class="platform-link">
           <span class="platform-icon">▶️</span>
           <span>YouTube Shorts</span>
           <small>@antagonistics-v1s</small>
